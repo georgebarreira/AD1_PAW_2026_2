@@ -20,4 +20,7 @@ $imprimir = calcularTempoEmprestado($usuarios, $dias);
 foreach ($imprimir as $usuario => $totalDias) {
     echo $usuario . " => " . $totalDias . "\n";
 }
+    /* 
+        trabalhei com a idéia de um hash set chave valor só a sintaxe apresentou dificuldades
+    */
 ?>
